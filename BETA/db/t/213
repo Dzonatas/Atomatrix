@@ -4,415 +4,983 @@ scroll	(6,27)	?
 task	(6,27)	# 0
 t	(6,27)	# 0
 input	(6,27)	?
-map	(6,27)	A 51
+map	(6,27)	A 122
 A 3
 # 0
-# -334
+# -2244
 U ATOMATRIX 20040113
 A 3
 # 0
-# -306
+# -2216
 U ] Alchematrix 0.1.0.10
 A 3
 # 0
-# -278
+# -2188
 U type 'help'
 A 3
 # 0
-# -250
+# -2160
 U &#10144; l
 A 3
 # 0
-# -222
+# -2132
 U office model(#479)
 A 3
 # 0
-# -194
+# -2104
 U large windows display outside
 A 3
 # 0
-# -166
+# -2076
 U You see the timepiece [currently &#9793;+1JO:D:2NM3C](#271) and the Project Documentation(#144).
 A 3
 # 0
-# -138
+# -2048
 U exits:    exit
 A 3
 # 0
-# -110
+# -2020
 U &#10144; .
 A 3
 # 0
-# -82
+# -1992
 U Alchematrix 0.1.0.10
 A 3
 # 0
-# -54
+# -1964
 U type 'help'
 A 3
 # 0
-# -26
+# -1936
 U &#10144; test
 A 3
 # 0
-# 2
+# -1908
 U ok
 A 3
 # 0
-# 30
+# -1880
 U &#65533;
 A 3
 # 0
-# 58
+# -1852
 U {652, 813, {"hello"}}
 A 3
 # 0
-# 86
+# -1824
 U ._keywords
 A 3
 # 144
-# 86
+# -1824
 U .tmp
 A 3
 # 216
-# 86
+# -1824
 U .kernel
 A 3
 # 288
-# 86
+# -1824
 U 
 A 3
 # 0
-# 114
+# -1796
 U .interface
 A 3
 # 144
-# 114
+# -1796
 U 
 A 3
 # 0
-# 142
+# -1768
 U &#65533;
 A 3
 # 0
-# 170
+# -1740
 U &#10144; .
 A 3
 # 0
-# 198
+# -1712
 U Alchematrix 0.1.0.10
 A 3
 # 0
-# 226
+# -1684
 U type 'help'
 A 3
 # 0
-# 254
+# -1656
 U &#10144; exit
 A 3
 # 0
-# 282
+# -1628
 U cybertronix(#477)
 A 3
 # 0
-# 310
+# -1600
 U You see the IONIX System Computer(#254) and a teletype(#256).
 A 3
 # 0
-# 338
+# -1572
 U exits:    office  laboratory  exit
 A 3
 # 0
-# 366
+# -1544
 U &#10144; quit
 A 3
 # 0
-# 394
+# -1516
 U &#10144; 
 A 3
 # 0
-# 422
+# -1488
 U &#10144; 
 A 3
 # 0
-# 450
+# -1460
 U &#10144; kghvik
 A 3
 # 0
-# 478
+# -1432
 U dunno
 A 3
 # 0
-# 506
+# -1404
 U type 'help'
 A 3
 # 0
-# 534
+# -1376
 U &#10144; look
 A 3
 # 0
-# 562
+# -1348
 U cybertronix(#477)
 A 3
 # 0
-# 590
+# -1320
 U You see the IONIX System Computer(#254) and a teletype(#256).
 A 3
 # 0
-# 618
+# -1292
 U exits:    office  laboratory  exit
 A 3
 # 0
-# 646
+# -1264
 U &#10144; exit
 A 3
 # 0
-# 674
+# -1236
 U 810 level twenty one(#476)
 A 3
 # 0
-# 702
+# -1208
 U exits:    classroom  cybertronix  down
 A 3
 # 0
-# 730
+# -1180
 U &#10144; exit
 A 3
 # 0
-# 758
+# -1152
 U dunno
 A 3
 # 0
-# 786
+# -1124
 U type 'help'
 A 3
 # 0
-# 814
+# -1096
 U &#10144; quit
 A 3
 # 0
-# 842
+# -1068
 U &#10144; stop
 A 3
 # 0
-# 870
+# -1040
 U dunno
 A 3
 # 0
-# 898
+# -1012
 U type 'help'
 A 3
 # 0
-# 926
+# -984
 U &#10144; 
 A 3
 # 0
-# 954
-U 
-output	(6,27)	A 51
+# -956
+U Alchematrix 0.1.0.10
 A 3
 # 0
-# -334
+# -928
+U type 'help'
+A 3
+# 0
+# -900
+U &#10144; quit
+A 3
+# 0
+# -872
+U &#10144; stop
+A 3
+# 0
+# -844
+U dunno
+A 3
+# 0
+# -816
+U type 'help'
+A 3
+# 0
+# -788
+U &#10144; help
+A 3
+# 0
+# -760
+U 
+A 3
+# 0
+# -732
+U Enter one line of text that is within single quotes yet do not type the
+A 3
+# 0
+# -704
+U single quotes.
+A 3
+# 0
+# -676
+U 
+A 3
+# 0
+# -648
+U 
+A 3
+# 88
+# -648
+U 'help beginner'
+A 3
+# 0
+# -620
+U 
+A 3
+# 88
+# -620
+U 'help commands'
+A 3
+# 0
+# -592
+U 
+A 3
+# 88
+# -592
+U 'help atomatrix'
+A 3
+# 0
+# -564
+U 
+A 3
+# 0
+# -536
+U Enter 'help beginner'
+A 3
+# 0
+# -508
+U &#10144; help beginner
+A 3
+# 0
+# -480
+U 
+A 3
+# 0
+# -452
+U 
+A 3
+# 0
+# -424
+U This document briefly explains to the reader about the ATOMATRIX
+A 3
+# 0
+# -396
+U environment.
+A 3
+# 0
+# -368
+U 
+A 3
+# 0
+# -340
+U The theory of "object orientation", when applied, made a significant
+A 3
+# 0
+# -312
+U advancement to the methodology of cybernetics, devices that relate an
+A 3
+# 0
+# -284
+U interface between human actions or senses to the computer hardware and
+A 3
+# 0
+# -256
+U software.
+A 3
+# 0
+# -228
+U 
+A 3
+# 0
+# -200
+U We invite the reader to experience this cybernetic environment.  You are
+A 3
+# 0
+# -172
+U able to discover the abilities within the environment by interactive usage
+A 3
+# 0
+# -144
+U more so than by explanation.  Because one of our goals is to allow
+A 3
+# 0
+# -116
+U communication between diverse individuals, we do not want to depend on a
+A 3
+# 0
+# -88
+U literal explanation of the environment that is written in only one
+A 3
+# 0
+# -60
+U language.  The primary cybernetic method, however, to interact with the
+A 3
+# 0
+# -32
+U environment is the command line interface.  You are able to type simple
+A 3
+# 0
+# -4
+U phrases or clauses to cause action.  Your actions are, then, bound by a
+A 3
+# 0
+# 24
+U perspective reference within the cybernetic environment, known as the
+A 3
+# 0
+# 52
+U avatar.  Your avatar acts as an extension to the environment here.
+A 3
+# 0
+# 80
+U 
+A 3
+# 0
+# 108
+U For example, if you type "look", you should receive a description of the
+A 3
+# 0
+# 136
+U virtual area around your avatar.
+A 3
+# 0
+# 164
+U 
+A 3
+# 0
+# 192
+U As you discover the environment, notice how you are able to sense the
+A 3
+# 0
+# 220
+U objects around your avatar.  Those objects within your avatar's perspective
+A 3
+# 0
+# 248
+U interact by a method of "object orientation" being applied.
+A 3
+# 0
+# 276
+U 
+A 3
+# 0
+# 304
+U Enter "help commands" to receive further instruction.
+A 3
+# 0
+# 332
+U &#10144; help commands
+A 3
+# 0
+# 360
+U 
+A 3
+# 0
+# 388
+U 
+A 3
+# 0
+# 416
+U The area decription, after you type "look", usually includes the text
+A 3
+# 0
+# 444
+U "Exits:" that lists the possible commands you could enter to move from one
+A 3
+# 0
+# 472
+U area to another.
+A 3
+# 0
+# 500
+U 
+A 3
+# 0
+# 528
+U If you notice an object, like the IONIX PC, use the command "look at IONIX
+A 3
+# 0
+# 556
+U PC" to receive a decrtipion of it.  Usually, the command "look at OBJECT"
+A 3
+# 0
+# 584
+U (where OBJECT is the object you specify), returns a description.
+A 3
+# 0
+# 612
+U &#10144; look
+A 3
+# 0
+# 640
+U 810 level twenty one(#476)
+A 3
+# 0
+# 668
+U exits:    classroom  cybertronix  down
+A 3
+# 0
+# 696
+U &#10144; exit
+A 3
+# 0
+# 724
+U dunno
+A 3
+# 0
+# 752
+U type 'help'
+A 3
+# 0
+# 780
+U &#10144; quit
+A 3
+# 0
+# 808
+U &#10144; quit
+A 3
+# 0
+# 836
+U &#10144; stop
+A 3
+# 0
+# 864
+U dunno
+A 3
+# 0
+# 892
+U type 'help'
+A 3
+# 0
+# 920
+U &#10144; 
+A 3
+# 0
+# 948
+U 
+output	(6,27)	A 122
+A 3
+# 0
+# -2244
 U ATOMATRIX 20040113
 A 3
 # 0
-# -306
+# -2216
 U ] Alchematrix 0.1.0.10
 A 3
 # 0
-# -278
+# -2188
 U type 'help'
 A 3
 # 0
-# -250
+# -2160
 U &#10144; l
 A 3
 # 0
-# -222
+# -2132
 U office model(#479)
 A 3
 # 0
-# -194
+# -2104
 U large windows display outside
 A 3
 # 0
-# -166
+# -2076
 U You see the timepiece [currently &#9793;+1JO:D:2NM3C](#271) and the Project Documentation(#144).
 A 3
 # 0
-# -138
+# -2048
 U exits:    exit
 A 3
 # 0
-# -110
+# -2020
 U &#10144; .
 A 3
 # 0
-# -82
+# -1992
 U Alchematrix 0.1.0.10
 A 3
 # 0
-# -54
+# -1964
 U type 'help'
 A 3
 # 0
-# -26
+# -1936
 U &#10144; test
 A 3
 # 0
-# 2
+# -1908
 U ok
 A 3
 # 0
-# 30
+# -1880
 U &#65533;
 A 3
 # 0
-# 58
+# -1852
 U {652, 813, {"hello"}}
 A 3
 # 0
-# 86
+# -1824
 U ._keywords
 A 3
 # 144
-# 86
+# -1824
 U .tmp
 A 3
 # 216
-# 86
+# -1824
 U .kernel
 A 3
 # 288
-# 86
+# -1824
 U 
 A 3
 # 0
-# 114
+# -1796
 U .interface
 A 3
 # 144
-# 114
+# -1796
 U 
 A 3
 # 0
-# 142
+# -1768
 U &#65533;
 A 3
 # 0
-# 170
+# -1740
 U &#10144; .
 A 3
 # 0
-# 198
+# -1712
 U Alchematrix 0.1.0.10
 A 3
 # 0
-# 226
+# -1684
 U type 'help'
 A 3
 # 0
-# 254
+# -1656
 U &#10144; exit
 A 3
 # 0
-# 282
+# -1628
 U cybertronix(#477)
 A 3
 # 0
-# 310
+# -1600
 U You see the IONIX System Computer(#254) and a teletype(#256).
 A 3
 # 0
-# 338
+# -1572
 U exits:    office  laboratory  exit
 A 3
 # 0
-# 366
+# -1544
 U &#10144; quit
 A 3
 # 0
-# 394
+# -1516
 U &#10144; 
 A 3
 # 0
-# 422
+# -1488
 U &#10144; 
 A 3
 # 0
-# 450
+# -1460
 U &#10144; kghvik
 A 3
 # 0
-# 478
+# -1432
 U dunno
 A 3
 # 0
-# 506
+# -1404
 U type 'help'
 A 3
 # 0
-# 534
+# -1376
 U &#10144; look
 A 3
 # 0
-# 562
+# -1348
 U cybertronix(#477)
 A 3
 # 0
-# 590
+# -1320
 U You see the IONIX System Computer(#254) and a teletype(#256).
 A 3
 # 0
-# 618
+# -1292
 U exits:    office  laboratory  exit
 A 3
 # 0
-# 646
+# -1264
 U &#10144; exit
 A 3
 # 0
-# 674
+# -1236
 U 810 level twenty one(#476)
 A 3
 # 0
-# 702
+# -1208
 U exits:    classroom  cybertronix  down
 A 3
 # 0
-# 730
+# -1180
 U &#10144; exit
 A 3
 # 0
-# 758
+# -1152
 U dunno
 A 3
 # 0
-# 786
+# -1124
 U type 'help'
 A 3
 # 0
-# 814
+# -1096
 U &#10144; quit
 A 3
 # 0
-# 842
+# -1068
 U &#10144; stop
 A 3
 # 0
-# 870
+# -1040
 U dunno
 A 3
 # 0
-# 898
+# -1012
 U type 'help'
 A 3
 # 0
-# 926
+# -984
 U &#10144; 
 A 3
 # 0
-# 954
+# -956
+U Alchematrix 0.1.0.10
+A 3
+# 0
+# -928
+U type 'help'
+A 3
+# 0
+# -900
+U &#10144; quit
+A 3
+# 0
+# -872
+U &#10144; stop
+A 3
+# 0
+# -844
+U dunno
+A 3
+# 0
+# -816
+U type 'help'
+A 3
+# 0
+# -788
+U &#10144; help
+A 3
+# 0
+# -760
+U 
+A 3
+# 0
+# -732
+U Enter one line of text that is within single quotes yet do not type the
+A 3
+# 0
+# -704
+U single quotes.
+A 3
+# 0
+# -676
+U 
+A 3
+# 0
+# -648
+U 
+A 3
+# 88
+# -648
+U 'help beginner'
+A 3
+# 0
+# -620
+U 
+A 3
+# 88
+# -620
+U 'help commands'
+A 3
+# 0
+# -592
+U 
+A 3
+# 88
+# -592
+U 'help atomatrix'
+A 3
+# 0
+# -564
+U 
+A 3
+# 0
+# -536
+U Enter 'help beginner'
+A 3
+# 0
+# -508
+U &#10144; help beginner
+A 3
+# 0
+# -480
+U 
+A 3
+# 0
+# -452
+U 
+A 3
+# 0
+# -424
+U This document briefly explains to the reader about the ATOMATRIX
+A 3
+# 0
+# -396
+U environment.
+A 3
+# 0
+# -368
+U 
+A 3
+# 0
+# -340
+U The theory of "object orientation", when applied, made a significant
+A 3
+# 0
+# -312
+U advancement to the methodology of cybernetics, devices that relate an
+A 3
+# 0
+# -284
+U interface between human actions or senses to the computer hardware and
+A 3
+# 0
+# -256
+U software.
+A 3
+# 0
+# -228
+U 
+A 3
+# 0
+# -200
+U We invite the reader to experience this cybernetic environment.  You are
+A 3
+# 0
+# -172
+U able to discover the abilities within the environment by interactive usage
+A 3
+# 0
+# -144
+U more so than by explanation.  Because one of our goals is to allow
+A 3
+# 0
+# -116
+U communication between diverse individuals, we do not want to depend on a
+A 3
+# 0
+# -88
+U literal explanation of the environment that is written in only one
+A 3
+# 0
+# -60
+U language.  The primary cybernetic method, however, to interact with the
+A 3
+# 0
+# -32
+U environment is the command line interface.  You are able to type simple
+A 3
+# 0
+# -4
+U phrases or clauses to cause action.  Your actions are, then, bound by a
+A 3
+# 0
+# 24
+U perspective reference within the cybernetic environment, known as the
+A 3
+# 0
+# 52
+U avatar.  Your avatar acts as an extension to the environment here.
+A 3
+# 0
+# 80
+U 
+A 3
+# 0
+# 108
+U For example, if you type "look", you should receive a description of the
+A 3
+# 0
+# 136
+U virtual area around your avatar.
+A 3
+# 0
+# 164
+U 
+A 3
+# 0
+# 192
+U As you discover the environment, notice how you are able to sense the
+A 3
+# 0
+# 220
+U objects around your avatar.  Those objects within your avatar's perspective
+A 3
+# 0
+# 248
+U interact by a method of "object orientation" being applied.
+A 3
+# 0
+# 276
+U 
+A 3
+# 0
+# 304
+U Enter "help commands" to receive further instruction.
+A 3
+# 0
+# 332
+U &#10144; help commands
+A 3
+# 0
+# 360
+U 
+A 3
+# 0
+# 388
+U 
+A 3
+# 0
+# 416
+U The area decription, after you type "look", usually includes the text
+A 3
+# 0
+# 444
+U "Exits:" that lists the possible commands you could enter to move from one
+A 3
+# 0
+# 472
+U area to another.
+A 3
+# 0
+# 500
+U 
+A 3
+# 0
+# 528
+U If you notice an object, like the IONIX PC, use the command "look at IONIX
+A 3
+# 0
+# 556
+U PC" to receive a decrtipion of it.  Usually, the command "look at OBJECT"
+A 3
+# 0
+# 584
+U (where OBJECT is the object you specify), returns a description.
+A 3
+# 0
+# 612
+U &#10144; look
+A 3
+# 0
+# 640
+U 810 level twenty one(#476)
+A 3
+# 0
+# 668
+U exits:    classroom  cybertronix  down
+A 3
+# 0
+# 696
+U &#10144; exit
+A 3
+# 0
+# 724
+U dunno
+A 3
+# 0
+# 752
+U type 'help'
+A 3
+# 0
+# 780
+U &#10144; quit
+A 3
+# 0
+# 808
+U &#10144; quit
+A 3
+# 0
+# 836
+U &#10144; stop
+A 3
+# 0
+# 864
+U dunno
+A 3
+# 0
+# 892
+U type 'help'
+A 3
+# 0
+# 920
+U &#10144; 
+A 3
+# 0
+# 948
 U 
 wnd	(6,27)	# 0
 text	(6,27)	?

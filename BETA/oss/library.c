@@ -10,28 +10,13 @@
 
 #if defined( MICROSOFT_win32 )
 # include <windows.h>
-
-#elif defined( UNIX_darwin )
-# include <mach-o/dyld.h>
-
-#elif defined( UNIX_freebsd ) || defined( UNIX_linux )
-# include <dlfcn.h>
-
+#else
+# error
 #endif
 
-/*
-struct _loadp				// structure to manage single load of dynamic executables
-	{
-	string		path ;		// path to dynamic executable
-	unsigned	attached ;
-	struct _loadp *	loadpp ;
-	}				// threads ???? tls ???? UPDATE::: uses win32 fibers instead
 
 
-typedef struct _loadp	loadpp ;
-*/
-
-atom			aLibrary ;
+atom			aLibrary	    = atominul;
 atom			aLibraryError ;
 atom			aLibraryVariable ;
 atom			aLibraryVariant ;
